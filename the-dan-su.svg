@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+<rect width="600" height="400" fill="#e8eef4"/>
+<circle cx="470" cy="80" r="120" fill="#dde6ee"/>
+<!-- bản hợp đồng -->
+<g transform="rotate(-6 230 215)">
+<rect x="130" y="70" width="200" height="270" rx="6" fill="#ffffff" stroke="#c7d2dc" stroke-width="2"/>
+<rect x="160" y="105" width="140" height="10" rx="5" fill="#14304a"/>
+<rect x="160" y="140" width="140" height="6" rx="3" fill="#b8c5d1"/>
+<rect x="160" y="160" width="120" height="6" rx="3" fill="#b8c5d1"/>
+<rect x="160" y="180" width="140" height="6" rx="3" fill="#b8c5d1"/>
+<rect x="160" y="200" width="100" height="6" rx="3" fill="#b8c5d1"/>
+<rect x="160" y="220" width="130" height="6" rx="3" fill="#b8c5d1"/>
+<path d="M165 295 q15 -25 30 0 t30 0 t25 -5" fill="none" stroke="#14304a" stroke-width="3" stroke-linecap="round"/>
+<path d="M240 300 q12 -20 24 0 t24 -2" fill="none" stroke="#8a3b12" stroke-width="3" stroke-linecap="round"/>
+</g>
+<!-- cán cân -->
+<g stroke="#14304a" stroke-width="6" stroke-linecap="round" fill="none">
+<line x1="420" y1="120" x2="420" y2="320"/>
+<line x1="360" y1="320" x2="480" y2="320"/>
+<line x1="345" y1="150" x2="495" y2="150"/>
+<line x1="345" y1="150" x2="320" y2="230"/>
+<line x1="345" y1="150" x2="370" y2="230"/>
+<line x1="495" y1="150" x2="470" y2="230"/>
+<line x1="495" y1="150" x2="520" y2="230"/>
+</g>
+<path d="M310 230 h70 a35 22 0 0 1 -70 0z" fill="#8a3b12"/>
+<path d="M460 230 h70 a35 22 0 0 1 -70 0z" fill="#8a3b12"/>
+<circle cx="420" cy="118" r="12" fill="#8a3b12"/>
+</svg>
